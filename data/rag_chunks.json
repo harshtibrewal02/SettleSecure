@@ -1,0 +1,98 @@
+[
+  {
+    "chunk_id": "SOP-SETL-014-S1",
+    "doc_id": "SOP-SETL-014",
+    "doc_title": "Settlement SLA Policy",
+    "source_file": "settlement_sla_policy.pdf",
+    "section_heading": "1. Purpose",
+    "text": "1. Purpose\nThis circular defines the expected settlement timeline (SLA) between transaction approval at the payment\ngateway and credit of funds to the merchant's linked bank account, and establishes escalation ownership when\nthe SLA is breached."
+  },
+  {
+    "chunk_id": "SOP-SETL-014-S2",
+    "doc_id": "SOP-SETL-014",
+    "doc_title": "Settlement SLA Policy",
+    "source_file": "settlement_sla_policy.pdf",
+    "section_heading": "2. Standard Settlement Window",
+    "text": "2. Standard Settlement Window\nAll approved transactions must settle to the merchant within T+1 business day of the transaction date, where T is\nthe date of gateway approval. A transaction is considered SLA-breached if no settlement batch confirmation is\nreceived from the acquiring bank by 23:59 on T+1."
+  },
+  {
+    "chunk_id": "SOP-SETL-014-S3",
+    "doc_id": "SOP-SETL-014",
+    "doc_title": "Settlement SLA Policy",
+    "source_file": "settlement_sla_policy.pdf",
+    "section_heading": "3. Severity Classification",
+    "text": "3. Severity Classification\nBreach severity is classified by exposure amount and merchant count: LOW (single merchant, under Rs 50,000),\nMEDIUM (up to 10 merchants or under Rs 5 lakh), HIGH (more than 10 merchants or over Rs 5 lakh, indicating a\nsystemic batch-level failure rather than an isolated merchant issue)."
+  },
+  {
+    "chunk_id": "SOP-SETL-014-S4",
+    "doc_id": "SOP-SETL-014",
+    "doc_title": "Settlement SLA Policy",
+    "source_file": "settlement_sla_policy.pdf",
+    "section_heading": "4. Escalation Ownership",
+    "text": "4. Escalation Ownership\nLOW severity breaches are auto-retried by the settlement engine without human involvement. MEDIUM and\nHIGH severity breaches must be escalated to the relevant acquiring bank's operations desk within one hour of\ndetection, with a provisional merchant credit considered for HIGH severity cases pending resolution.\nInternal \u2014 Operations \u2014 Internal Use Only \u2014 Page 1"
+  },
+  {
+    "chunk_id": "ADV-BANKC-007-S1",
+    "doc_id": "ADV-BANKC-007",
+    "doc_title": "Acquiring Bank Advisory: Bank_C Batch Reconciliation - Known Limitation",
+    "source_file": "bank_c_batch_retry_advisory.pdf",
+    "section_heading": "1. Summary",
+    "text": "1. Summary\nThis advisory documents a known limitation in Bank_C's batch reconciliation pipeline. Unlike Bank_A, Bank_B,\nBank_D, and Bank_E, Bank_C's current settlement processor (version 1) does not automatically retry a batch\nupload after a terminal-side timeout. All other partner banks in this network retry automatically up to three times\nbefore marking a batch as failed."
+  },
+  {
+    "chunk_id": "ADV-BANKC-007-S2",
+    "doc_id": "ADV-BANKC-007",
+    "doc_title": "Acquiring Bank Advisory: Bank_C Batch Reconciliation - Known Limitation",
+    "source_file": "bank_c_batch_retry_advisory.pdf",
+    "section_heading": "2. Interaction With Terminal Firmware v2.3",
+    "text": "2. Interaction With Terminal Firmware v2.3\nTerminal firmware v2.3 has a known intermittent batch-upload timeout during the nightly settlement window,\nindependent of which acquiring bank is involved. On banks with automatic retry, this timeout is transparent to the\nmerchant and settlement completes on schedule. On Bank_C, because no automatic retry exists, a v2.3 timeout\nresults in the batch being dropped entirely and marked MISSING rather than retried."
+  },
+  {
+    "chunk_id": "ADV-BANKC-007-S3",
+    "doc_id": "ADV-BANKC-007",
+    "doc_title": "Acquiring Bank Advisory: Bank_C Batch Reconciliation - Known Limitation",
+    "source_file": "bank_c_batch_retry_advisory.pdf",
+    "section_heading": "3. Affected Population",
+    "text": "3. Affected Population\nAny merchant settling through Bank_C on a terminal running firmware v2.3 is at elevated risk of a missed\nsettlement batch. This risk does not apply to Bank_C merchants on other firmware versions, nor to v2.3\nmerchants settling through other banks, since both conditions must hold simultaneously."
+  },
+  {
+    "chunk_id": "ADV-BANKC-007-S4",
+    "doc_id": "ADV-BANKC-007",
+    "doc_title": "Acquiring Bank Advisory: Bank_C Batch Reconciliation - Known Limitation",
+    "source_file": "bank_c_batch_retry_advisory.pdf",
+    "section_heading": "4. Remediation Status",
+    "text": "4. Remediation Status\nBank_C has been notified of this limitation. A processor upgrade adding automatic retry logic is scheduled for a\nfuture release. Until deployed, any MISSING batch matching this profile (Bank_C plus firmware v2.3) should be\ntreated as a known, recurring failure mode rather than a novel incident, and escalated directly to Bank_C\noperations with reference to this advisory.\nInternal \u2014 Bank Operations \u2014 Internal Use Only \u2014 Page 1"
+  },
+  {
+    "chunk_id": "SOP-RISK-022-S1",
+    "doc_id": "SOP-RISK-022",
+    "doc_title": "Chargeback Risk and Provisional Credit Guidelines",
+    "source_file": "chargeback_and_provisional_credit_guidelines.pdf",
+    "section_heading": "1. Purpose",
+    "text": "1. Purpose\nThis circular guides the decision to issue a provisional merchant credit ahead of full settlement resolution, and\nhow to assess chargeback risk arising from delayed settlement communication to merchants."
+  },
+  {
+    "chunk_id": "SOP-RISK-022-S2",
+    "doc_id": "SOP-RISK-022",
+    "doc_title": "Chargeback Risk and Provisional Credit Guidelines",
+    "source_file": "chargeback_and_provisional_credit_guidelines.pdf",
+    "section_heading": "2. When Provisional Credit Applies",
+    "text": "2. When Provisional Credit Applies\nProvisional credit may be issued when a HIGH severity settlement breach (as defined in the Settlement SLA\nPolicy) has a known, previously documented root cause with a resolution history exceeding 80 percent\nsuccessful recovery within 48 hours. This avoids withholding merchant funds for issues that are administrative\nrather than indicative of fraud or ledger discrepancy."
+  },
+  {
+    "chunk_id": "SOP-RISK-022-S3",
+    "doc_id": "SOP-RISK-022",
+    "doc_title": "Chargeback Risk and Provisional Credit Guidelines",
+    "source_file": "chargeback_and_provisional_credit_guidelines.pdf",
+    "section_heading": "3. Chargeback Risk From Delayed Settlement",
+    "text": "3. Chargeback Risk From Delayed Settlement\nMerchants who do not receive timely settlement communication are statistically more likely to raise support\ndisputes that convert into chargeback-risk tickets, even when the underlying transaction was legitimate. Proactive\nmerchant notification of a known, recurring failure mode measurably reduces this secondary risk."
+  },
+  {
+    "chunk_id": "SOP-RISK-022-S4",
+    "doc_id": "SOP-RISK-022",
+    "doc_title": "Chargeback Risk and Provisional Credit Guidelines",
+    "source_file": "chargeback_and_provisional_credit_guidelines.pdf",
+    "section_heading": "4. Required Documentation",
+    "text": "4. Required Documentation\nAny incident report recommending provisional credit must reference the specific advisory or policy document\nestablishing the root cause, the number of prior similar incidents, and their historical resolution time, to support\naudit review.\nInternal \u2014 Risk & Compliance \u2014 Internal Use Only \u2014 Page 1"
+  }
+]

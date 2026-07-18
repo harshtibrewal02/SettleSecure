@@ -1,0 +1,1276 @@
+[
+  {
+    "terminal_id": "POS-0001",
+    "merchant_id": "MER-0001",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0002",
+    "merchant_id": "MER-0002",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0003",
+    "merchant_id": "MER-0003",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0004",
+    "merchant_id": "MER-0004",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0005",
+    "merchant_id": "MER-0005",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0006",
+    "merchant_id": "MER-0006",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0007",
+    "merchant_id": "MER-0007",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0008",
+    "merchant_id": "MER-0008",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0009",
+    "merchant_id": "MER-0009",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0010",
+    "merchant_id": "MER-0010",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0011",
+    "merchant_id": "MER-0011",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0012",
+    "merchant_id": "MER-0012",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0013",
+    "merchant_id": "MER-0013",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0014",
+    "merchant_id": "MER-0014",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0015",
+    "merchant_id": "MER-0015",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0016",
+    "merchant_id": "MER-0016",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0017",
+    "merchant_id": "MER-0017",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0018",
+    "merchant_id": "MER-0018",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0019",
+    "merchant_id": "MER-0019",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0020",
+    "merchant_id": "MER-0020",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0021",
+    "merchant_id": "MER-0021",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0022",
+    "merchant_id": "MER-0022",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0023",
+    "merchant_id": "MER-0023",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0024",
+    "merchant_id": "MER-0024",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0025",
+    "merchant_id": "MER-0025",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0026",
+    "merchant_id": "MER-0026",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0027",
+    "merchant_id": "MER-0027",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0028",
+    "merchant_id": "MER-0028",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0029",
+    "merchant_id": "MER-0029",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0030",
+    "merchant_id": "MER-0030",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0031",
+    "merchant_id": "MER-0031",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0032",
+    "merchant_id": "MER-0032",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0033",
+    "merchant_id": "MER-0033",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0034",
+    "merchant_id": "MER-0034",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0035",
+    "merchant_id": "MER-0035",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0036",
+    "merchant_id": "MER-0036",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0037",
+    "merchant_id": "MER-0037",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0038",
+    "merchant_id": "MER-0038",
+    "firmware_version": "v2.1",
+    "region": "North",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0039",
+    "merchant_id": "MER-0039",
+    "firmware_version": "v2.4",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0040",
+    "merchant_id": "MER-0040",
+    "firmware_version": "v3.0",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0041",
+    "merchant_id": "MER-0041",
+    "firmware_version": "v2.2",
+    "region": "Central",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0042",
+    "merchant_id": "MER-0042",
+    "firmware_version": "v2.1",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0043",
+    "merchant_id": "MER-0043",
+    "firmware_version": "v2.3",
+    "region": "North",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0044",
+    "merchant_id": "MER-0044",
+    "firmware_version": "v2.1",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0045",
+    "merchant_id": "MER-0045",
+    "firmware_version": "v2.3",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      },
+      {
+        "event": "batch_upload_timeout",
+        "timestamp": "2026-06-02T02:14:00"
+      },
+      {
+        "event": "online",
+        "timestamp": "2026-06-02T02:16:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0046",
+    "merchant_id": "MER-0046",
+    "firmware_version": "v2.2",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0047",
+    "merchant_id": "MER-0047",
+    "firmware_version": "v2.4",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0048",
+    "merchant_id": "MER-0048",
+    "firmware_version": "v3.0",
+    "region": "Central",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0049",
+    "merchant_id": "MER-0049",
+    "firmware_version": "v2.1",
+    "region": "North",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0050",
+    "merchant_id": "MER-0050",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0051",
+    "merchant_id": "MER-0051",
+    "firmware_version": "v3.0",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0052",
+    "merchant_id": "MER-0052",
+    "firmware_version": "v3.0",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0053",
+    "merchant_id": "MER-0053",
+    "firmware_version": "v3.0",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0054",
+    "merchant_id": "MER-0054",
+    "firmware_version": "v3.0",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0055",
+    "merchant_id": "MER-0055",
+    "firmware_version": "v3.0",
+    "region": "East",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0056",
+    "merchant_id": "MER-0056",
+    "firmware_version": "v3.0",
+    "region": "North",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0057",
+    "merchant_id": "MER-0057",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0058",
+    "merchant_id": "MER-0058",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0059",
+    "merchant_id": "MER-0059",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0060",
+    "merchant_id": "MER-0060",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0061",
+    "merchant_id": "MER-0061",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0062",
+    "merchant_id": "MER-0062",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0063",
+    "merchant_id": "MER-0063",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0064",
+    "merchant_id": "MER-0064",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0065",
+    "merchant_id": "MER-0065",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0066",
+    "merchant_id": "MER-0066",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0067",
+    "merchant_id": "MER-0067",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0068",
+    "merchant_id": "MER-0068",
+    "firmware_version": "v2.4",
+    "region": "South",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0069",
+    "merchant_id": "MER-0069",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0070",
+    "merchant_id": "MER-0070",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0071",
+    "merchant_id": "MER-0071",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0072",
+    "merchant_id": "MER-0072",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0073",
+    "merchant_id": "MER-0073",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  },
+  {
+    "terminal_id": "POS-0074",
+    "merchant_id": "MER-0074",
+    "firmware_version": "v2.1",
+    "region": "West",
+    "last_heartbeat": "2026-06-02T08:45:00",
+    "events": [
+      {
+        "event": "heartbeat_ok",
+        "timestamp": "2026-06-01T09:00:00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+incident_id,root_cause,bank_id,firmware_version,region,resolved,resolution_time_hours,date
+INC-1001,"Bank_C batch settlement missing - v2.3 terminals, South region, no auto-retry",Bank_C,v2.3,South,True,6.5,2026-04-14
+INC-1002,"Bank_C batch settlement missing - v2.3 terminals, South region, no auto-retry",Bank_C,v2.3,South,True,5.0,2026-05-02
+INC-1003,"Bank_C batch settlement missing - v2.3 terminals, South region, no auto-retry",Bank_C,v2.3,South,True,7.5,2026-05-20
+INC-1004,"Terminal firmware v2.3 batch upload timeout, Bank_B auto-retry succeeded, no merchant impact",Bank_B,v2.3,South,True,0.5,2026-05-03
+INC-1005,Regional network outage during nightly settlement job,Bank_D,v2.4,West,True,3.0,2026-03-11
+INC-1006,"Duplicate batch ID collision at acquirer, resolved by manual reconciliation",Bank_A,v3.0,North,True,12.0,2026-02-18
+INC-1007,Bank reconciliation server maintenance window overlap,Bank_E,v2.2,Central,True,2.0,2026-04-01
+INC-1008,"Bank_C batch settlement missing - v2.3 terminals, South region, no auto-retry",Bank_C,v2.3,South,True,8.0,2026-06-01
+INC-1009,"Card network downtime, unrelated to settlement pipeline",Bank_B,v2.1,East,True,1.5,2026-01-22
+INC-1010,"Terminal offline due to power outage, single merchant only",Bank_D,v2.2,West,True,4.0,2026-03-29
+INC-1011,"Bank_C batch settlement missing - v2.3 terminals, South region, escalated to bank ops, no fix deployed yet",Bank_C,v2.3,South,False,24.0,2026-06-10
+INC-1012,Merchant onboarding data mismatch caused settlement rejection,Bank_A,v2.1,North,True,3.5,2026-02-05
+INC-1013,"Bank_E gateway certificate expiry, batch rejected",Bank_E,v2.4,Central,True,9.0,2026-04-25
+INC-1014,"Bank_C batch settlement missing - v2.3 terminals, South region, no auto-retry",Bank_C,v2.3,South,True,6.0,2026-06-08
+INC-1015,"Chargeback spike investigation, unrelated to settlement delay",Bank_B,v2.4,East,True,15.0,2026-01-10
+INC-1016,"Bank_A batch settlement missing - v2.4 terminals, South region, root cause unclear",Bank_A,v2.4,South,True,30.0,2026-03-02
+INC-1017,"Bank_A batch settlement missing - v2.4 terminals, South region, still under investigation",Bank_A,v2.4,South,False,40.0,2026-05-28
+INC-1018,"Bank_E batch settlement missing - v2.1 terminals, West region, resolved via manual retry",Bank_E,v2.1,West,True,4.0,2026-02-14
+INC-1019,"Bank_E batch settlement missing - v2.1 terminals, West region, resolved via manual retry",Bank_E,v2.1,West,True,3.5,2026-04-09
+INC-1020,"Bank_E batch settlement missing - v2.1 terminals, West region, resolved via manual retry",Bank_E,v2.1,West,True,5.0,2026-05-15

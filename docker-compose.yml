@@ -1,0 +1,40 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: settlement_sentinel_pg
+    environment:
+      POSTGRES_USER: sentinel
+      POSTGRES_PASSWORD: sentinel_local_pw
+      POSTGRES_DB: settlement_sentinel
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  neo4j:
+    image: neo4j:5.24-community
+    container_name: settlement_sentinel_neo4j
+    environment:
+      NEO4J_AUTH: neo4j/sentinel_local_pw
+      NEO4J_PLUGINS: '["apoc"]'
+    ports:
+      - "7474:7474"   # browser UI -> http://localhost:7474
+      - "7687:7687"   # bolt protocol -> used by our python driver
+    volumes:
+      - neo4j_data:/data
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: settlement_sentinel_qdrant
+    ports:
+      - "6333:6333"   # REST/gRPC API
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  pg_data:
+  neo4j_data:
+  qdrant_data:
