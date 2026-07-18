@@ -7,9 +7,6 @@
 🎥 **Demo video:** 
 
 https://github.com/user-attachments/assets/e9b5e78a-3007-47d2-8dc4-6bc230e7c274
-
-Here's a caption-style description you can place above or below the video — written as flowing description text, not timestamps:
-
 ---
 
 **This demo video demonstrates Settlement Sentinel, an agentic AI system that autonomously investigates merchant payment settlement failures across five real scenarios, showing every stage from live agent reasoning to human review to full observability.**
