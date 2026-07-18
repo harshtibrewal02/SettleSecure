@@ -8,6 +8,17 @@
 
 https://github.com/user-attachments/assets/e9b5e78a-3007-47d2-8dc4-6bc230e7c274
 
+Here's a caption-style description you can place above or below the video — written as flowing description text, not timestamps:
+
+---
+
+**This demo video demonstrates Settlement Sentinel, an agentic AI system that autonomously investigates merchant payment settlement failures across five real scenarios, showing every stage from live agent reasoning to human review to full observability.**
+
+The video opens on the dashboard in a clean, empty state, then walks through a live investigation of `BATCH-18A` - a settlement batch affecting 37 merchants. Each of the five agents fires in real time over a live streaming connection: the Retrieval Agent pulls the batch's exact financial details, the Graph Reasoning Agent traces a shared pattern across the affected merchants and cites the specific internal policy document that explains the root cause, the Financial Analysis Agent calculates severity and a confidence score from real historical incident data, and the Action Agent — since confidence clears the required threshold, automatically escalates the case to the bank. The moment this happens, a real formatted notification lands in Slack, which the video cuts to directly, showing the escalation arriving in an actual bank-ops channel in real time.
+
+The video then runs through four more scenarios back to back, each demonstrating a different outcome the system can reach: a case with a perfect historical resolution track record that gets confidently auto-escalated, a small single-merchant case with low exposure that triggers an automatic retry instead of any escalation, and two cases that don't meet the confidence bar for automated action, one because it's a large-scale incident with a mixed track record, and one because it's a genuinely novel failure pattern with no historical precedent at all. Both of these are routed to human review instead of being auto-resolved, and just like the auto-escalated cases, each of these also triggers its own real Slack notification the moment it's flagged, so a human reviewer is notified immediately, the same way the bank-ops team is notified for an automatic escalation.
+
+The video then shows the Escalated to Human queue, where these flagged cases wait for review, and demonstrates approving one with a reviewer note attached. It also shows the system detecting and warning about a duplicate investigation before allowing a batch to be re-investigated, the Reports Archive holding a permanent record of every investigation, and the KPI strip summarizing exposure, confidence, and resolution rates across all cases. Finally, it cuts to Langfuse, showing the full trace of everything that happened underneath the dashboard, every agent step, every tool call, and every AI-generated response, fully logged and inspectable.
 ---
 
 ## Table of Contents
@@ -41,17 +52,8 @@ This is not a rare edge case. It is one of the largest, most repetitive operatio
 
 ### Why it's still a manual problem
 
-Most "AI for fintech" tooling in this space — and most portfolio projects that attempt it — focus on **fraud classification**: a model trained to output a fraud/not-fraud label from transaction features. That's a well-worn problem with public datasets and a clear evaluation metric, which is exactly why it doesn't reflect where the real operational cost actually sits.
-
 Settlement investigation is a different kind of problem. It isn't "classify this transaction" — it's "figure out, across four disconnected systems, why this specific batch of money didn't move, whether this has happened before, what the internal policy says to do about it, and whether the confidence in that conclusion is high enough to act on without a human." Existing reconciliation tooling generally solves the *matching* problem (does this bank record correspond to this gateway transaction) — matching is necessary but is not the same problem as *explaining why a mismatch happened in the first place*. That gap — causal investigation, not record-matching — is what's still done manually today, and it's the gap this project targets.
 
-### Why this is a good fit for agentic AI specifically
-
-This problem has a shape that plays to an agent pipeline's actual strengths, rather than being agentic for its own sake:
-
-- **The evidence is genuinely scattered** across systems with different data models (relational facts, a relationship network, unstructured policy text) — a single model or a single database query can't reason across all three.
-- **The right response depends on both severity *and* historical confidence**, which are independent variables — a large incident isn't automatically a well-understood one, and a small incident with no precedent still deserves caution. That's a multi-step reasoning problem, not a lookup.
-- **The output needs to be auditable**, not just accurate — a root-cause explanation that can't cite *which* policy document or *which* historical incidents it's based on isn't usable in a real ops or compliance context.
 
 ---
 
@@ -73,53 +75,9 @@ The specific scenario implemented — merchant settlement batch failures — is 
 
 ## Architecture
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  SYNTHETIC OPERATIONAL DATA                                       │
-│  CSV/JSON (merchants, transactions, settlements, past incidents)  │
-│  + 3 PDF bank policy circulars                                    │
-└──────────────────────────────┬──────────────────────────────────┘
-                                │
-                ┌───────────────┼───────────────┐
-                ▼               ▼               ▼
-        ┌──────────────┐ ┌──────────────┐ ┌──────────────┐
-        │  PostgreSQL   │ │    Neo4j      │ │   Qdrant      │
-        │  exact facts  │ │ relationships │ │ policy vectors│
-        └──────┬───────┘ └──────┬───────┘ └──────┬───────┘
-               │                │                │
-               ▼                ▼                ▼
-        ┌─────────────────────────────────────────────────┐
-        │              MCP TOOL SERVERS                     │
-        │  settlement_data  │  knowledge_base  │  bank_ops  │
-        └──────────────────────┬──────────────────────────┘
-                                │  tool calls (real MCP protocol)
-                                ▼
-        ┌─────────────────────────────────────────────────┐
-        │        LANGGRAPH MULTI-AGENT PIPELINE              │
-        │                                                     │
-        │  Retrieval → Graph Reasoning → Financial Analysis   │
-        │       → Action → Report                             │
-        │                                                     │
-        │  LLM reasoning: Groq (Llama 3.3 70B)                │
-        └──────────────────────┬──────────────────────────┘
-                                │
-                    ┌───────────┴───────────┐
-                    ▼                       ▼
-            ┌──────────────┐        ┌──────────────┐
-            │   FastAPI     │        │   Langfuse    │
-            │  + SSE stream │◄ - - - │  full tracing │
-            └──────┬───────┘        └──────────────┘
-                    │
-        ┌───────────┴───────────┐
-        ▼                       ▼
-┌──────────────┐        ┌──────────────┐
-│ React          │        │    Slack      │
-│ Dashboard      │        │ notifications │
-└──────────────┘        └──────────────┘
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ac0d8e4e-64ff-477f-84bb-68f462a0cf97" />
 
-    All infrastructure containerized via Docker Compose.
-    100% free-tier stack — no paid APIs anywhere.
-```
+
 
 **Why three separate databases instead of one?** Each stores a fundamentally different *shape* of data, and using the right tool for each avoids forcing awkward queries onto the wrong engine:
 
@@ -156,9 +114,6 @@ The specific scenario implemented — merchant settlement batch failures — is 
 settlement-sentinel/
 ├── data/                          # generated data (see below)
 │   └── bank_circulars/            # 3 policy PDFs — the RAG corpus
-├── data_generation/
-│   ├── build_data.py              # deterministic CSV/JSON generator
-│   └── build_circulars.py         # generates the policy PDFs
 ├── backend/
 │   ├── postgres_schema.sql
 │   ├── incident_schema.sql
