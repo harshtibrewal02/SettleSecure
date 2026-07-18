@@ -80,7 +80,7 @@ The specific scenario implemented — merchant settlement batch failures — is 
 
 ## Tech stack & justification
 
-| Layer | Technology | Why this, and why free |
+| Layer | Technology | Why this? |
 |---|---|---|
 | LLM inference | **Groq** (Llama 3.3 70B) | Free tier, extremely fast inference (matters for a live-streaming demo where you're watching agents "think" in real time) |
 | Embeddings | **sentence-transformers** (`all-MiniLM-L6-v2`) | Runs fully locally, zero API cost, no rate limits, no data leaves your machine |
