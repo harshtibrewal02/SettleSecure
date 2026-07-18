@@ -6,7 +6,9 @@
 
 🎥 **Demo video:** 
 
-https://github.com/user-attachments/assets/e9b5e78a-3007-47d2-8dc4-6bc230e7c274
+https://github.com/user-attachments/assets/d75236f2-16c9-4b8a-ac00-d006f1f53e7d
+
+
 ---
 
 **This demo video demonstrates Settlement Sentinel, an agentic AI system that autonomously investigates merchant payment settlement failures across five real scenarios, showing every stage from live agent reasoning to human review to full observability.**
