@@ -1,4 +1,4 @@
-# Settlement Sentinel
+# [**Settle_Secure**](https://github.com/harshtibrewal02/Settle_Secure)
 
 **Agentic AI that autonomously investigates merchant payment settlement failures — the way a human ops analyst would.**
 
@@ -8,7 +8,7 @@
 
 https://github.com/user-attachments/assets/d75236f2-16c9-4b8a-ac00-d006f1f53e7d
 
-This demo video demonstrates Settlement Sentinel, an agentic AI system that autonomously investigates merchant payment settlement failures across five real scenarios, showing every stage from live agent reasoning to human review to full observability.
+This demo video demonstrates Settle_Secure, an agentic AI system that autonomously investigates merchant payment settlement failures across five real scenarios, showing every stage from live agent reasoning to human review to full observability.
 The video opens on the dashboard in a clean, empty state, then walks through a live investigation of BATCH-18A - a settlement batch affecting 37 merchants. Each of the five agents fires in real time over a live streaming connection: the Retrieval Agent pulls the batch's exact financial details, the Graph Reasoning Agent traces a shared pattern across the affected merchants and cites the specific internal policy document that explains the root cause, the Financial Analysis Agent calculates severity and a confidence score from real historical incident data, and the Action Agent - since confidence clears the required threshold, automatically escalates the case to the bank. The moment this happens, a real formatted notification lands in Slack, which the video cuts to directly, showing the escalation arriving in an actual bank-ops channel in real time.
 The video then runs through four more scenarios back to back, each demonstrating a different outcome the system can reach: a case with a perfect historical resolution track record that gets confidently auto-escalated, a small single-merchant case with low exposure that triggers an automatic retry instead of any escalation, and two cases that don't meet the confidence bar for automated action, one because it's a large-scale incident with a mixed track record, and one because it's a genuinely novel failure pattern with no historical precedent at all. Both of these are routed to human review instead of being auto-resolved, and just like the auto-escalated cases, each of these also triggers its own real Slack notification the moment it's flagged, so a human reviewer is notified immediately, the same way the bank-ops team is notified for an automatic escalation.
 The video then shows the Escalated to Human queue, where these flagged cases wait for review, and demonstrates approving one with a reviewer note attached. It also shows the system detecting and warning about a duplicate investigation before allowing a batch to be re-investigated, the Reports Archive holding a permanent record of every investigation, and the KPI strip summarizing exposure, confidence, and resolution rates across all cases. Finally, it cuts to Langfuse, showing the full trace of everything that happened underneath the dashboard, every agent step, every tool call, and every AI-generated response, fully logged and inspectable.
@@ -50,7 +50,7 @@ Settlement investigation is a different kind of problem. It isn't "classify this
 
 ## How this solves it
 
-**Settlement Sentinel** is a five-agent investigation pipeline that mirrors how a human analyst would actually work a case, rather than a single model producing a single prediction:
+**Settle_Secure** is a five-agent investigation pipeline that mirrors how a human analyst would actually work a case, rather than a single model producing a single prediction:
 
 1. **Retrieve** the failing batch's exact facts (who's affected, how much money, which bank).
 2. **Reason over a relationship graph** to find what the affected merchants share in common that unaffected ones don't — this is the step that turns "these 37 merchants happened to fail" into a provable, specific cause, using control-group merchants in the data that share two of three risk attributes but still settled fine.
@@ -102,7 +102,7 @@ The specific scenario implemented — merchant settlement batch failures — is 
 ## Project structure
 
 ```
-settlement-sentinel/
+Settle_Secure/
 ├── data/                          # generated data (see below)
 │   └── bank_circulars/            # 3 policy PDFs — the RAG corpus
 ├── backend/
