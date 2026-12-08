@@ -1,4 +1,4 @@
-# [**Settle_Secure**](https://github.com/harshtibrewal02/Settle_Secure)
+# [**SettleSecure**](https://github.com/harshtibrewal02/Settle_Secure)
 
 **Agentic AI that autonomously investigates merchant payment settlement failures — the way a human ops analyst would.**
 
@@ -50,7 +50,7 @@ Settlement investigation is a different kind of problem. It isn't "classify this
 
 ## How this solves it
 
-**Settle_Secure** is a five-agent investigation pipeline that mirrors how a human analyst would actually work a case, rather than a single model producing a single prediction:
+**SettleSecure** is a five-agent investigation pipeline that mirrors how a human analyst would actually work a case, rather than a single model producing a single prediction:
 
 1. **Retrieve** the failing batch's exact facts (who's affected, how much money, which bank).
 2. **Reason over a relationship graph** to find what the affected merchants share in common that unaffected ones don't — this is the step that turns "these 37 merchants happened to fail" into a provable, specific cause, using control-group merchants in the data that share two of three risk attributes but still settled fine.
@@ -102,7 +102,7 @@ The specific scenario implemented — merchant settlement batch failures — is 
 ## Project structure
 
 ```
-Settle_Secure/
+SettleSecure/
 ├── data/                          # generated data (see below)
 │   └── bank_circulars/            # 3 policy PDFs — the RAG corpus
 ├── backend/
